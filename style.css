@@ -1,0 +1,103 @@
+/* Spacetime Drifter's site: dark space, the game's faint grid, its cyan and gold. */
+:root {
+  --bg: #05050a;
+  --panel: rgba(10, 18, 26, 0.72);
+  --line: rgba(0, 255, 255, 0.28);
+  --cyan: #00ffff;
+  --drift: #78dcff;
+  --gold: #ffc850;
+  --text: #dfe8ef;
+  --dim: #8fa0ad;
+  --wide: 68rem;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* the game's grid, faint */
+  background:
+    linear-gradient(rgba(90, 120, 200, 0.07) 1px, transparent 1px) 0 0 / 48px 48px,
+    linear-gradient(90deg, rgba(90, 120, 200, 0.07) 1px, transparent 1px) 0 0 / 48px 48px,
+    radial-gradient(ellipse at 50% -10%, rgba(80, 60, 160, 0.25), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+a { color: var(--drift); }
+a:hover { color: var(--cyan); }
+
+.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 1.25rem; }
+
+/* Headings in the game's spirit: wide, uppercase, spaced */
+h1, h2, h3, .brand, .button {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+h2 { font-size: 1.35rem; margin: 3.5rem 0 1.25rem; color: #fff; }
+h3 { font-size: 1rem; margin: 0 0 0.4rem; }
+
+/* --- Top bar --- */
+.top { border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 3.5rem; }
+.brand { color: #fff; text-decoration: none; font-size: 0.95rem; display: flex; align-items: center; gap: 0.6rem; }
+.brand img { width: 28px; height: 28px; border-radius: 6px; }
+.top nav a { color: var(--dim); text-decoration: none; margin-left: 1.25rem; font-size: 0.9rem; }
+.top nav a:hover { color: var(--cyan); }
+
+/* --- Hero --- */
+.hero { padding: 2.5rem 0 1rem; text-align: center; }
+.hero .feature {
+  width: 100%; max-width: 1024px; aspect-ratio: 1024 / 500;
+  border-radius: 10px; border: 1px solid var(--line);
+  box-shadow: 0 0 60px rgba(0, 255, 255, 0.08);
+  display: block; margin: 0 auto;
+}
+.tagline { font-size: 1.3rem; color: #fff; margin: 1.75rem auto 0.5rem; max-width: 40rem; }
+.sub { color: var(--dim); margin: 0 auto 1.75rem; max-width: 38rem; }
+
+.button {
+  display: inline-block; padding: 0.85rem 1.6rem; border: 2px solid var(--line);
+  background: rgba(0, 255, 255, 0.08); color: #fff; text-decoration: none; font-size: 0.95rem;
+  border-radius: 4px;
+}
+.button:hover { background: rgba(0, 255, 255, 0.16); border-color: var(--cyan); color: #fff; }
+.button.soon { color: var(--dim); border-color: rgba(255, 255, 255, 0.15); background: transparent; cursor: default; }
+
+/* --- Stages --- */
+.stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+.stage { background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 8px; padding: 1.1rem 1.2rem; }
+.stage p { margin: 0; color: var(--dim); font-size: 0.95rem; }
+.stage.c1 h3 { color: var(--cyan); }
+.stage.c2 h3 { color: var(--gold); }
+.stage.c3 h3 { color: #6fe3c8; }
+.stage.c4 h3 { color: #ff9d4d; }
+.stage.c5 h3 { color: #c49bff; }
+
+/* --- Screenshots --- */
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1rem; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.08); }
+.shots figcaption { color: var(--dim); font-size: 0.85rem; margin-top: 0.35rem; }
+
+/* --- Feature list --- */
+.features { columns: 2 18rem; column-gap: 2.5rem; padding: 0; list-style: none; margin: 0; }
+.features li { break-inside: avoid; padding: 0.35rem 0 0.35rem 1.4rem; position: relative; }
+.features li::before { content: ""; position: absolute; left: 0; top: 0.95em; width: 0.55rem; height: 0.55rem; border: 2px solid var(--cyan); transform: rotate(45deg); }
+
+/* --- Text pages (privacy) --- */
+.page { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 1rem; }
+.page h1 { font-size: 1.6rem; color: #fff; margin: 0 0 0.25rem; }
+.page h2 { font-size: 1.05rem; margin: 2.25rem 0 0.5rem; color: var(--drift); }
+.page .date { color: var(--dim); margin-top: 0; }
+
+/* --- Footer --- */
+footer { margin-top: 4.5rem; border-top: 1px solid rgba(255, 255, 255, 0.06); color: var(--dim); font-size: 0.9rem; }
+footer .wrap { padding: 1.5rem 1.25rem 2.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
+footer a { color: var(--dim); }
