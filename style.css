@@ -64,12 +64,12 @@ h3 { font-size: 1rem; margin: 0 0 0.4rem; }
 .sub { color: var(--dim); margin: 0 auto 1.75rem; max-width: 38rem; }
 
 .button {
-  display: inline-block; padding: 0.85rem 1.6rem; border: 2px solid var(--line);
-  background: rgba(0, 255, 255, 0.08); color: #fff; text-decoration: none; font-size: 0.95rem;
+  display: inline-block; padding: 0.85rem 1.6rem; border: 2px solid var(--cyan);
+  background: rgba(0, 255, 255, 0.14); color: #fff; text-decoration: none; font-size: 0.95rem;
   border-radius: 4px;
 }
-.button:hover { background: rgba(0, 255, 255, 0.16); border-color: var(--cyan); color: #fff; }
-.button.soon { color: var(--dim); border-color: rgba(255, 255, 255, 0.15); background: transparent; cursor: default; }
+.button:hover { background: rgba(0, 255, 255, 0.28); border-color: var(--cyan); color: #fff; }
+.get { margin: 3rem 0 0; text-align: center; }
 
 /* --- Stages: a picture from the game over its text --- */
 .stages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
